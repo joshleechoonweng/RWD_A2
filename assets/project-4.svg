@@ -1,0 +1,12 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A237E;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#1A237E;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#E8E8E8"/>
+  <rect width="400" height="400" fill="url(#grad4)"/>
+  <rect x="80" y="80" width="240" height="240" fill="#1A237E" opacity="0.2" rx="20"/>
+  <text x="200" y="210" font-family="Inter, sans-serif" font-size="24" fill="#222222" text-anchor="middle" opacity="0.5">Project 4</text>
+</svg>

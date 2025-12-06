@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio 2025 — Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-content">
+        <div class="brand">Portfolio</div>
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">☰</button>
+        <nav id="main-nav" class="nav" aria-hidden="true">
+          <button id="navClose" class="nav-close" aria-label="Close menu">✕</button>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="#about">About Us</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image-container">
+        <img src="assets/hero.jpg" alt="Portfolio hero" class="hero-image">
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <h1>Portfolio 2025</h1>
+          <p class="hero-subtitle">Graphic Design, Branding, Editorial</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container projects-section">
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Masonry grid: mixed sizes -->
+        <article class="project-card card-size-1" data-title="Website Design" data-desc="Website Design (Figma)" data-img="assets/website-design.svg">
+          <img src="assets/website-design.svg" alt="Website Design" loading="lazy">
+          <div class="card-overlay">
+            <h3>Website Design</h3>
+            <p>Figma</p>
+          </div>
+        </article>
+
+        <article class="project-card card-size-2" data-title="Editorial Design" data-desc="Magazine layout and typography" data-img="assets/project-2.svg">
+          <img src="assets/project-2.svg" alt="Editorial Design" loading="lazy">
+          <div class="card-overlay">
+            <h3>Editorial Design</h3>
+            <p>Magazine</p>
+          </div>
+        </article>
+
+        <article class="project-card card-size-1" data-title="Packaging Design" data-desc="Product packaging system" data-img="assets/project-3.svg">
+          <img src="assets/project-3.svg" alt="Packaging Design" loading="lazy">
+          <div class="card-overlay">
+            <h3>Packaging Design</h3>
+            <p>Product</p>
+          </div>
+        </article>
+
+        <article class="project-card card-size-1" data-title="Digital Experience" data-desc="Web and app interface design" data-img="assets/project-4.svg">
+          <img src="assets/project-4.svg" alt="Digital Experience" loading="lazy">
+          <div class="card-overlay">
+            <h3>Digital Experience</h3>
+            <p>Interface</p>
+          </div>
+        </article>
+
+        <article class="project-card card-size-2" data-title="Print Campaign" data-desc="Poster and collateral suite" data-img="assets/project-5.svg">
+          <img src="assets/project-5.svg" alt="Print Campaign" loading="lazy">
+          <div class="card-overlay">
+            <h3>Print Campaign</h3>
+            <p>Advertising</p>
+          </div>
+        </article>
+
+        <article class="project-card card-size-1" data-title="Brand Refresh" data-desc="Logo and identity update" data-img="assets/project-6.svg">
+          <img src="assets/project-6.svg" alt="Brand Refresh" loading="lazy">
+          <div class="card-overlay">
+            <h3>Brand Refresh</h3>
+            <p>Rebranding</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" class="container about-section">
+      <h2>About</h2>
+      <p>A collection of recent design projects exploring branding, editorial, packaging, and digital experiences. Each project reflects a commitment to refined aesthetics and thoughtful problem-solving.</p>
+      <p style="margin-top: 16px;"><strong>Contact:</strong> hello@example.com | <a href="#">Instagram</a> | <a href="#">LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- Modal for project details -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <img id="modalImg" src="" alt="Project image" class="modal-image">
+      <div class="modal-info">
+        <h3 id="modalTitle">Title</h3>
+        <p id="modalDesc">Description</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

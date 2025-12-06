@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4F4F4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8E8E8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A237E;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#1A237E;stop-opacity:0.05" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Base background -->
+  <rect width="1200" height="500" fill="url(#heroBg)"/>
+  
+  <!-- Decorative geometric shapes -->
+  <circle cx="100" cy="80" r="60" fill="#1A237E" opacity="0.08"/>
+  <circle cx="1100" cy="420" r="80" fill="#1A237E" opacity="0.06"/>
+  
+  <!-- Navy accent rectangles -->
+  <rect x="150" y="200" width="300" height="4" fill="#1A237E" opacity="0.15" rx="2"/>
+  <rect x="750" y="150" width="250" height="3" fill="#1A237E" opacity="0.12" rx="2"/>
+  
+  <!-- Subtle lines for visual interest -->
+  <line x1="0" y1="250" x2="1200" y2="250" stroke="#1A237E" stroke-width="1" opacity="0.05"/>
+  <line x1="600" y1="0" x2="600" y2="500" stroke="#1A237E" stroke-width="1" opacity="0.05"/>
+  
+  <!-- Accent geometric accent in corner -->
+  <polygon points="1200,0 1200,150 1050,0" fill="#1A237E" opacity="0.08"/>
+  <polygon points="0,500 0,350 150,500" fill="#1A237E" opacity="0.08"/>
+</svg>
